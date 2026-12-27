@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShubhPatra — Simple Pricing (From ₹99)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7A1626',
+        'on-primary': '#FBF5EA',
+        'primary-container': '#5E101D',
+        'on-primary-container': '#FBF5EA',
+        'secondary': '#A8791F',
+        'on-secondary': '#FBF5EA',
+        'secondary-container': '#F3E5C8',
+        'on-secondary-container': '#3F0D19',
+        'tertiary': '#1F6F6B',
+        'on-tertiary': '#FBF5EA',
+        'error': '#B42318',
+        'on-error': '#FFFFFF',
+        'background': '#FBF5EA',
+        'on-background': '#3F0D19',
+        'surface': '#FBF5EA',
+        'surface-container-lowest': '#FFFDF9',
+        'surface-container-low': '#F6EFE1',
+        'surface-container': '#EFE5D2',
+        'on-surface': '#3F0D19',
+        'on-surface-variant': '#6B3D46',
+        'outline': '#A8791F',
+        'outline-variant': '#DECBB1',
+        'inverse-surface': '#3F0D19',
+        'inverse-on-surface': '#FBF5EA',
+        'occ-engagement': '#B4536A',
+        'occ-housewarming': '#1F6F6B',
+        'occ-babyshower': '#6C93C7',
+        'occ-birthday': '#E09B1A',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', '"Noto Serif Tamil"', 'serif'],
+        'headline': ['"Fraunces"', '"Noto Serif Tamil"', 'serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', '"Noto Serif Tamil"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['46px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Serif+Tamil:wght@400;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    .kolam-subtle {
+      background-image: radial-gradient(circle at 20px 20px, rgba(168, 121, 31, 0.11) 1.5px, transparent 1.5px),
+                        radial-gradient(circle at 40px 40px, rgba(122, 22, 38, 0.06) 1.2px, transparent 1.2px);
+      background-size: 60px 60px;
+    }
+    .stationery-shadow { box-shadow: 0 18px 40px -14px rgba(63, 13, 25, 0.14); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- Header -->
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-5 md:px-10 py-3 flex items-center justify-between gap-4">
+      <a href="../sp-stationery-landing/StationeryLanding.html" class="flex items-center gap-2.5 shrink-0 min-h-[48px]">
+        <span class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M5 20V11c0-4.5 3.5-7.5 7-9 3.5 1.5 7 4.5 7 9v9"></path>
+            <path d="M9 20v-6a3 3 0 0 1 6 0v6"></path>
+          </svg>
+        </span>
+        <span class="font-headline text-headline-md text-primary font-semibold">ShubhPatra</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7" aria-label="Primary">
+        <a href="../sp-stationery-templates/StationeryTemplates.html" class="text-label-lg text-on-surface hover:text-primary transition-colors">Templates</a>
+        <a href="../sp-stationery-pricing/StationeryPricing.html" class="text-label-lg text-primary font-semibold">Pricing</a>
+        <a href="../sp-stationery-landing/StationeryLanding.html#how-it-works" class="text-label-lg text-on-surface hover:text-primary transition-colors">How it works</a>
+        <a href="../sp-stationery-design-system/StationeryDesignSystem.html" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors">Design system</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <div class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container-low p-1" role="group" aria-label="Language switch">
+          <button type="button" id="lang-en" class="px-3 py-1.5 rounded-full text-label-sm bg-primary text-on-primary">English</button>
+          <button type="button" id="lang-ta" class="px-3 py-1.5 rounded-full text-label-sm text-on-surface">தமிழ்</button>
+        </div>
+        <a href="../sp-stationery-builder/StationeryBuilder.html" class="hidden md:inline-flex items-center justify-center bg-primary text-on-primary text-label-lg px-5 min-h-[48px] rounded-full hover:bg-primary-container transition-colors">Create invitation</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-10 md:py-16">
+    <div class="max-w-7xl mx-auto px-5 md:px-10">
+
+      <!-- Page Heading (Left-aligned) -->
+      <div class="max-w-2xl mb-10">
+        <span class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-widest">One-time per celebration</span>
+        <h1 id="pricing-headline" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface mt-2">
+          Honest pricing, no monthly surprises
+        </h1>
+        <p class="text-body-lg text-on-surface-variant mt-3">
+          Design and preview your invitation for free. Pay once via UPI, card, or net banking only when you are ready to share.
+        </p>
+      </div>
+
+      <!-- 3 Pricing Plans -->
+      <section class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch mb-16">
+        <!-- Basic Plan -->
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-3xl p-7 flex flex-col justify-between gap-6">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-headline-lg text-on-surface">Basic</h2>
+              <span class="text-label-sm text-on-surface-variant bg-surface-container-low px-3 py-1 rounded-full">Intimate gatherings</span>
+            </div>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="font-headline text-display-lg text-on-surface tabular-nums">₹99</span>
+              <span class="text-body-sm text-on-surface-variant">one-time</span>
+            </div>
+            <p class="text-body-md text-on-surface-variant mt-2">Ideal for birthdays, griha pravesh, and single-day family functions.</p>
+            <div class="h-px bg-outline/30 my-5"></div>
+            <ul class="space-y-3 text-body-md text-on-surface">
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check</span>
+                <span>1 language (English, Tamil, or Hindi)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check</span>
+                <span>Up to 2 events &amp; Google Maps pin</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check</span>
+                <span>WhatsApp share link &amp; 30-day hosting</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check</span>
+                <span>Downloadable QR card</span>
+              </li>
+            </ul>
+          </div>
+          <a href="../sp-stationery-builder/StationeryBuilder.html" class="w-full inline-flex items-center justify-center min-h-[48px] rounded-full border border-outline bg-surface text-on-surface text-label-lg hover:bg-surface-container-low transition-colors">
+            Start with Basic
+          </a>
+        </article>
+
+        <!-- Plus Plan (Highlighted Popular) -->
+        <article class="bg-surface-container-lowest border-2 border-primary rounded-3xl p-7 stationery-shadow flex flex-col justify-between gap-6 relative">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-headline-lg text-primary">Plus</h2>
+              <span class="text-label-sm bg-primary text-on-primary px-3 py-1 rounded-full">Popular</span>
+            </div>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="font-headline text-display-lg text-primary tabular-nums">₹249</span>
+              <span class="text-body-sm text-on-surface-variant">one-time</span>
+            </div>
+            <p class="text-body-md text-on-surface-variant mt-2">Our favourite for weddings and engagements with multi-day schedules.</p>
+            <div class="h-px bg-outline/50 my-5"></div>
+            <ul class="space-y-3 text-body-md text-on-surface">
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+                <span>Bilingual card (English + Tamil / Hindi)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+                <span>Unlimited events + Add to Calendar (.ics)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+                <span>Live RSVP tracker with meal preferences</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+                <span>6-month hosting &amp; traditional music</span>
+              </li>
+            </ul>
+          </div>
+          <a href="../sp-stationery-builder/StationeryBuilder.html" class="w-full inline-flex items-center justify-center min-h-[48px] rounded-full bg-primary text-on-primary text-label-lg hover:bg-primary-container transition-colors">
+            Choose Plus — ₹249
+          </a>
+        </article>
+
+        <!-- Premium Plan -->
+        <article class="bg-surface-container-lowest border border-outline-variant rounded-3xl p-7 flex flex-col justify-between gap-6">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-headline-lg text-on-surface">Premium</h2>
+              <span class="text-label-sm text-on-surface bg-secondary-container px-3 py-1 rounded-full">Grand celebrations</span>
+            </div>
+            <div class="mt-4 flex items-baseline gap-2">
+              <span class="font-headline text-display-lg text-on-surface tabular-nums">₹499</span>
+              <span class="text-body-sm text-on-surface-variant">one-time</span>
+            </div>
+            <p class="text-body-md text-on-surface-variant mt-2">For destination weddings with photo galleries and concierge support.</p>
+            <div class="h-px bg-outline/30 my-5"></div>
+            <ul class="space-y-3 text-body-md text-on-surface">
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check</span>
+                <span>Everything in Plus, hosted for 1 full year</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check</span>
+                <span>12-photo pre-wedding gallery grid</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check</span>
+                <span>Custom link slug (e.g. /arjun-weds-meera)</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-tertiary text-[20px] shrink-0">check</span>
+                <span>Priority WhatsApp layout assistance</span>
+              </li>
+            </ul>
+          </div>
+          <a href="../sp-stationery-builder/StationeryBuilder.html" class="w-full inline-flex items-center justify-center min-h-[48px] rounded-full border border-outline bg-surface text-on-surface text-label-lg hover:bg-surface-container-low transition-colors">
+            Start with Premium
+          </a>
+        </article>
+      </section>
+
+      <!-- Comparison Table -->
+      <section class="mb-12">
+        <h2 class="font-headline text-headline-lg text-on-surface mb-5">Compare what is included</h2>
+        <div class="overflow-x-auto bg-surface-container-lowest border border-outline-variant rounded-2xl">
+          <table class="w-full text-left border-collapse min-w-[600px]">
+            <thead>
+              <tr class="border-b border-outline/50 bg-surface-container-low">
+                <th class="py-4 px-5 text-title-md text-on-surface">Feature</th>
+                <th class="py-4 px-5 text-title-md text-on-surface">Basic (₹99)</th>
+                <th class="py-4 px-5 text-title-md text-primary">Plus (₹249)</th>
+                <th class="py-4 px-5 text-title-md text-on-surface">Premium (₹499)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-outline/30 text-body-md">
+              <tr>
+                <td class="py-3.5 px-5 text-on-surface">Hosting duration</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">30 days</td>
+                <td class="py-3.5 px-5 font-medium text-on-surface">6 months</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">12 months</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-on-surface">Languages</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">1 language</td>
+                <td class="py-3.5 px-5 font-medium text-on-surface">Bilingual (EN + TA/HI)</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">Bilingual + custom fonts</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-on-surface">Events &amp; Muhurtham cards</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">Up to 2</td>
+                <td class="py-3.5 px-5 font-medium text-on-surface">Unlimited</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">Unlimited</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-on-surface">RSVP &amp; guest count tracker</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">—</td>
+                <td class="py-3.5 px-5 font-medium text-tertiary">Included</td>
+                <td class="py-3.5 px-5 text-tertiary">Included + CSV export</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-on-surface">Photo gallery grid</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">Cover photo</td>
+                <td class="py-3.5 px-5 font-medium text-on-surface">Up to 4 photos</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">Up to 12 photos</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 px-5 text-on-surface">No ShubhPatra watermark</td>
+                <td class="py-3.5 px-5 text-on-surface-variant">—</td>
+                <td class="py-3.5 px-5 font-medium text-tertiary">Removed</td>
+                <td class="py-3.5 px-5 text-tertiary">Removed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Short Refund Note -->
+      <section class="bg-surface-container-low border border-outline/50 rounded-2xl p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-start gap-3">
+          <span class="material-symbols-outlined text-secondary text-[24px] shrink-0 mt-0.5">verified_user</span>
+          <div>
+            <p class="text-title-md text-on-surface">24-hour full refund guarantee</p>
+            <p class="text-body-sm text-on-surface-variant mt-0.5">Changed your mind before sharing the link? Write to us within 24 hours of payment for a 100% refund to your original UPI or card.</p>
+          </div>
+        </div>
+        <a href="../sp-stationery-success/StationerySuccess.html" class="inline-flex items-center justify-center px-5 min-h-[48px] rounded-full border border-outline bg-surface text-on-surface text-label-lg hover:bg-surface-container-lowest transition-colors shrink-0">
+          See sample receipt
+        </a>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer (Faint Kolam Pattern) -->
+  <footer class="kolam-subtle border-t border-outline/40 py-12 mt-10">
+    <div class="max-w-7xl mx-auto px-5 md:px-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div>
+        <span class="font-headline text-headline-md text-primary font-semibold">ShubhPatra</span>
+        <p class="text-body-sm text-on-surface-variant mt-1">Fine Indian digital stationery • Made in Chennai &amp; Bengaluru</p>
+      </div>
+      <div class="flex flex-wrap gap-6 text-label-lg text-on-surface-variant">
+        <a href="../sp-stationery-templates/StationeryTemplates.html" class="hover:text-primary">Templates</a>
+        <a href="../sp-stationery-pricing/StationeryPricing.html" class="hover:text-primary">Pricing</a>
+        <a href="../sp-stationery-builder/StationeryBuilder.html" class="hover:text-primary">Create invitation</a>
+        <a href="../sp-stationery-design-system/StationeryDesignSystem.html" class="hover:text-primary">Design system</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const langEn = document.getElementById('lang-en');
+      const langTa = document.getElementById('lang-ta');
+      const headline = document.getElementById('pricing-headline');
+      langTa.addEventListener('click', () => {
+        langTa.className = 'px-3 py-1.5 rounded-full text-label-sm bg-primary text-on-primary';
+        langEn.className = 'px-3 py-1.5 rounded-full text-label-sm text-on-surface';
+        headline.textContent = 'ஒவ்வொரு விழாவிற்கும் எளிய கட்டணம்';
+      });
+      langEn.addEventListener('click', () => {
+        langEn.className = 'px-3 py-1.5 rounded-full text-label-sm bg-primary text-on-primary';
+        langTa.className = 'px-3 py-1.5 rounded-full text-label-sm text-on-surface';
+        headline.textContent = 'Honest pricing, no monthly surprises';
+      });
+    })();
+  </script>
+
+
+</body></html>
