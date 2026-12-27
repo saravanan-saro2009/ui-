@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShubhPatra — Pricing</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7D1017',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#9E2A2B',
+        'on-primary-container': '#FFEAE8',
+        'secondary': '#815600',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFBD58',
+        'on-secondary-container': '#3B2400',
+        'tertiary': '#00464C',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#005F67',
+        'on-tertiary-container': '#E0F7FA',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'background': '#FFF8F5',
+        'on-background': '#231914',
+        'surface': '#FFF8F5',
+        'surface-dim': '#EAD6CC',
+        'surface-bright': '#FFF8F5',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#FFF1EA',
+        'surface-container': '#FEEAE0',
+        'surface-container-high': '#F8E4DA',
+        'surface-container-highest': '#F2DFD5',
+        'on-surface': '#231914',
+        'surface-variant': '#FCDBD8',
+        'on-surface-variant': '#58413F',
+        'outline': '#8B716F',
+        'outline-variant': '#DFBFBC',
+        'inverse-surface': '#3A2E27',
+        'inverse-on-surface': '#FFEDE5',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-lg': ['24px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .soft-shadow { box-shadow: 0 12px 32px -8px rgba(35, 25, 20, 0.10); }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+
+  <!-- Top Navigation -->
+  <header class="bg-surface border-b border-outline-variant sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="../shubhpatra-landing/ShubhPatraLanding.html" class="flex items-center gap-2.5 shrink-0">
+        <span class="w-9 h-9 rounded-full bg-primary text-on-primary flex items-center justify-center">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 3c2.5 3.5 4 6.5 4 9a4 4 0 1 1-8 0c0-2.5 1.5-5.5 4-9Z"></path>
+            <path d="M12 12c3.5-1.5 6.5-1 8 1-2.5 2.5-5.5 3-8 1"></path>
+            <path d="M12 12c-3.5-1.5-6.5-1-8 1 2.5 2.5 5.5 3 8 1"></path>
+          </svg>
+        </span>
+        <span class="font-headline text-headline-md text-primary font-semibold">ShubhPatra</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7" aria-label="Primary">
+        <a href="../shubhpatra-templates/ShubhPatraTemplates.html" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors">Templates</a>
+        <a href="../shubhpatra-landing/ShubhPatraLanding.html#how-it-works" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors">How it Works</a>
+        <a href="../shubhpatra-pricing/ShubhPatraPricing.html" class="text-label-lg text-primary font-semibold">Pricing</a>
+        <a href="../shubhpatra-design-system/ShubhPatraDesignSystem.html" class="text-label-lg text-on-surface-variant hover:text-primary transition-colors">Design System</a>
+      </nav>
+      <a href="../shubhpatra-builder/ShubhPatraBuilder.html" class="inline-flex items-center gap-2 bg-primary text-on-primary text-label-lg px-5 py-2.5 rounded-full hover:bg-primary-container transition-colors">
+        <span>Create Invitation</span>
+        <span class="material-symbols-outlined text-body-md">arrow_forward</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-5 md:px-8 py-12 md:py-16 flex flex-col gap-14">
+    <div class="text-center max-w-2xl mx-auto flex flex-col gap-3">
+      <span class="self-center bg-secondary-container text-on-secondary-container text-label-sm px-3.5 py-1 rounded-full">Transparent One-Time Pricing</span>
+      <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface">Plans starting at ₹99</h1>
+      <p class="text-body-lg text-on-surface-variant">Pay only when you are ready to publish and share. Preview every template for free.</p>
+    </div>
+
+    <!-- 3 Pricing Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 soft-shadow flex flex-col justify-between gap-6">
+        <div class="flex flex-col gap-3">
+          <span class="text-label-sm text-secondary uppercase tracking-wider">Essential</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Single Event</h2>
+          <div class="font-mono text-display-md text-on-surface tabular-nums">₹99</div>
+          <p class="text-body-md text-on-surface-variant">For engagements, housewarmings, baby showers, and birthdays.</p>
+          <ul class="flex flex-col gap-2.5 pt-2 text-body-md text-on-surface">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span><span>1 ceremony card + Google Maps</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span><span>Tappable opening illustration</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span><span>30 days active link + QR code</span></li>
+          </ul>
+        </div>
+        <a href="../shubhpatra-builder/ShubhPatraBuilder.html" class="w-full text-center border border-primary text-primary text-label-lg py-3 rounded-full hover:bg-surface-container-low">Start at ₹99</a>
+      </div>
+
+      <div class="bg-primary text-on-primary rounded-xl p-6 soft-shadow flex flex-col justify-between gap-6 ring-4 ring-secondary-container">
+        <div class="flex flex-col gap-3">
+          <div class="flex items-center justify-between">
+            <span class="text-label-sm text-secondary-container uppercase tracking-wider">Celebration</span>
+            <span class="bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Most Popular</span>
+          </div>
+          <h2 class="font-headline text-headline-lg text-on-primary">Full Wedding</h2>
+          <div class="font-mono text-display-md text-on-primary tabular-nums">₹199</div>
+          <p class="text-body-md text-on-primary-container">Our signature 5-screen mobile invitation for Indian weddings.</p>
+          <ul class="flex flex-col gap-2.5 pt-2 text-body-md text-on-primary">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container">check_circle</span><span>Up to 5 events (Haldi, Sangeet, Wedding)</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container">check_circle</span><span>4-photo gallery &amp; live countdown</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary-container">check_circle</span><span>6 months hosting + unlimited edits</span></li>
+          </ul>
+        </div>
+        <a href="../shubhpatra-builder/ShubhPatraBuilder.html" class="w-full text-center bg-secondary-container text-on-secondary-container text-label-lg py-3 rounded-full">Choose Wedding Suite</a>
+      </div>
+
+      <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 soft-shadow flex flex-col justify-between gap-6">
+        <div class="flex flex-col gap-3">
+          <span class="text-label-sm text-secondary uppercase tracking-wider">Royal</span>
+          <h2 class="font-headline text-headline-lg text-on-surface">Bespoke Suite</h2>
+          <div class="font-mono text-display-md text-on-surface tabular-nums">₹399</div>
+          <p class="text-body-md text-on-surface-variant">For multi-city celebrations needing custom URLs and audio.</p>
+          <ul class="flex flex-col gap-2.5 pt-2 text-body-md text-on-surface">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span><span>Custom shubhpatra.in/names slug</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span><span>Shehnai / flute ambient audio</span></li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">check_circle</span><span>1 year hosting + priority WhatsApp help</span></li>
+          </ul>
+        </div>
+        <a href="../shubhpatra-builder/ShubhPatraBuilder.html" class="w-full text-center border border-primary text-primary text-label-lg py-3 rounded-full hover:bg-surface-container-low">Choose Royal</a>
+      </div>
+    </div>
+
+    <!-- Comparison Table -->
+    <section class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden soft-shadow">
+      <div class="px-6 py-4 bg-surface-container-low border-b border-outline-variant">
+        <h2 class="font-headline text-headline-md text-on-surface">Compare what is included</h2>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="border-b border-outline-variant text-label-sm text-on-surface-variant">
+              <th class="py-3.5 px-6">Feature</th>
+              <th class="py-3.5 px-6">Essential (₹99)</th>
+              <th class="py-3.5 px-6 text-primary">Celebration (₹199)</th>
+              <th class="py-3.5 px-6">Royal (₹399)</th>
+            </tr>
+          </thead>
+          <tbody class="text-body-md divide-y divide-outline-variant">
+            <tr>
+              <td class="py-3.5 px-6 font-medium">Event cards &amp; Maps</td>
+              <td class="py-3.5 px-6">1 event</td>
+              <td class="py-3.5 px-6 font-semibold text-primary">Up to 5 events</td>
+              <td class="py-3.5 px-6">Unlimited</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 px-6 font-medium">Photo gallery</td>
+              <td class="py-3.5 px-6">—</td>
+              <td class="py-3.5 px-6 font-semibold text-primary">4 photos</td>
+              <td class="py-3.5 px-6">8 photos</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 px-6 font-medium">Custom URL slug</td>
+              <td class="py-3.5 px-6">—</td>
+              <td class="py-3.5 px-6">—</td>
+              <td class="py-3.5 px-6">Included</td>
+            </tr>
+            <tr>
+              <td class="py-3.5 px-6 font-medium">Hosting validity</td>
+              <td class="py-3.5 px-6">30 days</td>
+              <td class="py-3.5 px-6 font-semibold text-primary">6 months</td>
+              <td class="py-3.5 px-6">1 year</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-inverse-surface text-inverse-on-surface py-10">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-body-md">
+      <span class="font-headline text-headline-md">ShubhPatra</span>
+      <span class="opacity-80">One-time pricing • UPI, Cards &amp; Netbanking supported</span>
+    </div>
+  </footer>
+
+
+</body></html>
